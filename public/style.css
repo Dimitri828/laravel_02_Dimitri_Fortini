@@ -1,0 +1,155 @@
+:root{
+    --wh: rgb(230, 230, 230);
+    --dwh:rgb(189, 189, 189);
+    --bl:rgb(10,10,10);
+    --az:rgb(128,177,206);
+}
+body{ background-color: rgba(10, 10, 10, 0.5);}
+
+
+h1{
+  font-family: "Cantata One", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--wh);
+}
+h2,h3,h4,.h1,.h2,.h3,.h4{
+    font-family: "Cantata One", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--wh);
+}
+
+p{
+    color: var(--wh);
+}
+
+.bg-bl{
+    background-color: var(--bl);
+    
+}
+
+
+.text-wh{
+    color: var(--wh);
+}
+
+.navbar-opacity{
+    opacity:0.7 ;
+}
+
+/* Navbar */
+.navbar,.navbar img{
+    height: 100px;
+}
+.navbar,.navbar img{
+    transition: 0.3s;
+}
+
+.nav-link{
+    font-family: "Cantata One";
+    color: var(--wh);
+    transition: 0.2s;
+    font-weight: bold;
+}
+.nav-link:hover{
+    color: rgb(255, 255, 255);
+    transform: scale(1.1);
+    text-shadow: 
+    2px 2px 4px rgb(255, 255, 255),
+    2px 2px 10px rgb(255, 255, 255),
+    2px 2px 20px rgb(255, 255, 255),
+    2px 2px 40px rgb(255, 255, 255);
+}   
+
+
+/* HEADER */
+.header-img{
+    height: 100vh;
+    background-image:linear-gradient(rgba(10,10,10,0.5),rgba(10,10,10,0.5)), url(/media/TopFinalFantasy.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+     
+
+    }
+
+/*Footer  */
+footer{
+    height: 50px;
+    background-color: var(--bl);
+    color: var(--wh);
+}
+.icon{
+    color: var(--wh);
+}
+/* Section Best-games */
+.games-box{
+    top: -100px;
+}
+.img-custom{
+    height: 70vh;
+    width: 100%;
+    transition: 0.3s;
+    cursor: pointer;
+    border: 1px solid rgb(10,10,10);
+}
+.img-custom:hover{
+    transform: scale(1.1);
+}
+
+/* Service */
+
+.col-custom{
+    background-color: rgba(10,10,10,0.5);
+}
+.accordion-button{
+    background-color: var(--az);
+    color: var(--bl);
+}
+.accordion-body , .accordion-body > p{
+    color: var(--bl);
+    background-color: var(--dwh);
+    font-weight: bold;
+}
+
+/* About us */
+
+.card-custom{
+    height: 300px;
+    transition: 0.3s;
+}
+.card-custom:hover{
+    transform: scale(1.1);
+}
+.card-custom img{
+    object-fit: contain;
+    object-position: center;
+    height: 100%;
+    width: 100%;
+    margin-left: 70px;
+}
+.btn-custom{
+    background-color: var(--az);
+    border: 2px solid var(--bl);
+    font-weight: bold;
+    color: var(--bl);
+}
+.btn-custom:hover{
+    background-color: rgb(25, 85, 196);
+    color: var(--bl);
+    border: 2px solid var(--bl);
+
+}
+.card-title{
+    color: var(--az);
+}
+
+/* About me */
+
+.about-me p{
+    background-color: rgba(10, 10, 10, 0.7);
+    padding: 5px;
+    border: 2px solid var(--az);
+}
+
+
